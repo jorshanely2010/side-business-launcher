@@ -100,7 +100,7 @@ Revenue per sale                 $____
 - Show three 30-day scenarios: low, base, stretch. Use realistic unit counts. For example:
 
 | Scenario | Sales | Revenue | Direct costs | Contribution |
-|---|---:|---:|---:|---:|
+|---|---|---|---|---|
 | Low | 1 | $ | $ | $ |
 | Base | 3 | $ | $ | $ |
 | Stretch | 6 | $ | $ | $ |

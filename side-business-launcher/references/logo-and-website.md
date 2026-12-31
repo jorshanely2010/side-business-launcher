@@ -148,7 +148,7 @@ Do not invent testimonials, ratings, "trusted by 100+ clients", awards, certific
 - One primary call to action, repeated. Keep button labels action-oriented: "Get a quote", "Book a walk", "Reserve a spot".
 - White space is good. Do not fill every section with cards.
 - Make the hero headline the largest text on the page. Keep body text at 16–18 px on mobile.
-- Check color contrast. The builder computes `--on-primary` and `--on-accent`, but review it. If a color is too light, darken the primary or let the builder pick dark text on it.
+- Check color contrast. The builder computes `--on-primary` and `--on-accent`, but review them. If a color is too light, darken the primary or let the builder pick dark text on it.
 - Do not use stock photos as if they are the user's own work. Use the logo, real photos, or no photos. If an image tool is used, label it as illustrative or keep it abstract.
 - No autoplay video, pop-ups, chat widgets or tracking pixels in the launch site. They slow the page and add nothing before the first sale.
 
