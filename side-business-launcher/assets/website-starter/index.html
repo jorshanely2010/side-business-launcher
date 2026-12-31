@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{BUSINESS_NAME}} — {{TAGLINE}}</title>
+  <meta name="description" content="{{META_DESCRIPTION}}">
+  <meta name="theme-color" content="{{PRIMARY}}">
+  <meta property="og:title" content="{{BUSINESS_NAME}} — {{TAGLINE}}">
+  <meta property="og:description" content="{{META_DESCRIPTION}}">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="{{BUSINESS_NAME}} home">
+        <img class="brand-mark" src="assets/logo-mark.svg" alt="" width="40" height="40">
+        <span class="brand-name">{{BUSINESS_NAME}}</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#fit">Who it's for</a>
+        <a href="#offer">Offer</a>
+        <a href="#process">How it works</a>
+        <a href="#about">About</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="btn btn-small" href="#contact">{{PRIMARY_CTA}}</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">{{EYEBROW}}</p>
+          <h1>{{HERO_HEADLINE}}</h1>
+          <p class="lede">{{HERO_SUBHEAD}}</p>
+          <div class="button-row">
+            <a class="btn" href="#contact">{{PRIMARY_CTA}}</a>
+            <a class="btn btn-ghost" href="#offer">{{SECONDARY_CTA}}</a>
+          </div>
+          <p class="micro">{{HERO_NOTE}}</p>
+        </div>
+
+        <aside class="hero-card" aria-label="Offer at a glance">
+          <div class="hero-card-top">
+            <span class="pill">{{CARD_TAG}}</span>
+            <span class="hero-mark-wrap">
+              <img class="hero-mark" src="assets/logo-mark.svg" alt="" width="56" height="56">
+            </span>
+          </div>
+          <p class="card-kicker">{{CARD_KICKER}}</p>
+          <p class="card-price">{{OFFER_PRICE}}</p>
+          <h2 class="card-title">{{OFFER_NAME}}</h2>
+          <p class="card-text">{{CARD_TEXT}}</p>
+          <ul class="check-list">
+            <li>{{CARD_BULLET_1}}</li>
+            <li>{{CARD_BULLET_2}}</li>
+            <li>{{CARD_BULLET_3}}</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="fit">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">{{FIT_EYEBROW}}</p>
+          <h2>{{FIT_TITLE}}</h2>
+        </div>
+        <div class="cards three">
+          <article class="info-card">
+            <span class="num">01</span>
+            <h3>{{FIT_1_TITLE}}</h3>
+            <p>{{FIT_1_BODY}}</p>
+          </article>
+          <article class="info-card">
+            <span class="num">02</span>
+            <h3>{{FIT_2_TITLE}}</h3>
+            <p>{{FIT_2_BODY}}</p>
+          </article>
+          <article class="info-card">
+            <span class="num">03</span>
+            <h3>{{FIT_3_TITLE}}</h3>
+            <p>{{FIT_3_BODY}}</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tint" id="offer">
+      <div class="wrap offer-grid">
+        <div class="offer-copy">
+          <p class="eyebrow">{{OFFER_EYEBROW}}</p>
+          <h2>{{OFFER_HEADLINE}}</h2>
+          <p class="body-large">{{OFFER_BODY}}</p>
+          <div class="price-line">
+            <span class="price">{{OFFER_PRICE}}</span>
+            <span class="price-note">{{OFFER_PRICE_NOTE}}</span>
+          </div>
+          <ul class="check-list offer-list">
+            <li>{{OFFER_BULLET_1}}</li>
+            <li>{{OFFER_BULLET_2}}</li>
+            <li>{{OFFER_BULLET_3}}</li>
+            <li>{{OFFER_BULLET_4}}</li>
+          </ul>
+          <a class="btn" href="#contact">{{PRIMARY_CTA}}</a>
+        </div>
+
+        <aside class="offer-note">
+          <p class="note-label">{{OFFER_NOTE_LABEL}}</p>
+          <p>{{OFFER_NOTE_BODY}}</p>
+          <hr>
+          <p class="note-label">{{OFFER_BEST_FOR_LABEL}}</p>
+          <p>{{OFFER_BEST_FOR_BODY}}</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="process">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">{{PROCESS_EYEBROW}}</p>
+          <h2>{{PROCESS_TITLE}}</h2>
+        </div>
+        <div class="steps">
+          <article class="step">
+            <span class="step-num">1.</span>
+            <h3>{{STEP_1_TITLE}}</h3>
+            <p>{{STEP_1_BODY}}</p>
+          </article>
+          <article class="step">
+            <span class="step-num">2.</span>
+            <h3>{{STEP_2_TITLE}}</h3>
+            <p>{{STEP_2_BODY}}</p>
+          </article>
+          <article class="step">
+            <span class="step-num">3.</span>
+            <h3>{{STEP_3_TITLE}}</h3>
+            <p>{{STEP_3_BODY}}</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tint" id="about">
+      <div class="wrap about-grid">
+        <div class="about-tile" aria-hidden="true">
+          <img src="assets/logo-mark.svg" alt="" width="148" height="148">
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow">{{ABOUT_EYEBROW}}</p>
+          <h2>{{ABOUT_HEADLINE}}</h2>
+          <p>{{ABOUT_BODY_1}}</p>
+          <p>{{ABOUT_BODY_2}}</p>
+          <p class="signature">{{FOUNDER_NAME}}</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="wrap faq-grid">
+        <div class="faq-intro">
+          <p class="eyebrow">{{FAQ_EYEBROW}}</p>
+          <h2>{{FAQ_TITLE}}</h2>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>{{FAQ_1_Q}}</summary>
+            <p>{{FAQ_1_A}}</p>
+          </details>
+          <details>
+            <summary>{{FAQ_2_Q}}</summary>
+            <p>{{FAQ_2_A}}</p>
+          </details>
+          <details>
+            <summary>{{FAQ_3_Q}}</summary>
+            <p>{{FAQ_3_A}}</p>
+          </details>
+          <details>
+            <summary>{{FAQ_4_Q}}</summary>
+            <p>{{FAQ_4_A}}</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-dark" id="contact">
+      <div class="wrap contact-grid">
+        <div class="contact-copy">
+          <p class="eyebrow">{{CONTACT_EYEBROW}}</p>
+          <h2>{{CONTACT_HEADLINE}}</h2>
+          <p>{{CONTACT_BODY}}</p>
+          <p class="contact-direct">Prefer email? <a href="mailto:{{EMAIL}}">{{EMAIL}}</a></p>
+          <p class="contact-note">{{CONTACT_NOTE}}</p>
+        </div>
+
+        <form class="contact-form" id="contact-form" data-email="{{EMAIL}}" novalidate>
+          <label for="name">Your name
+            <input id="name" name="name" type="text" autocomplete="name" placeholder="First and last name" required>
+          </label>
+          <label for="email">Your email
+            <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+          </label>
+          <label for="message">What do you need help with?
+            <textarea id="message" name="message" rows="4" placeholder="Tell me what you need and when you need it." required></textarea>
+          </label>
+          <button class="btn btn-light" type="submit">{{FORM_BUTTON}}</button>
+          <p class="form-note">This opens your email app with the message filled in. You can also email <a href="mailto:{{EMAIL}}">{{EMAIL}}</a> directly.</p>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="footer-brand" href="#top">
+        <img src="assets/logo-mark.svg" alt="" width="28" height="28">
+        <span>{{BUSINESS_NAME}}</span>
+      </a>
+      <p class="footer-meta">© <span id="year">2026</span> {{BUSINESS_NAME}} · {{FOOTER_LINE}}</p>
+    </div>
+  </footer>
+</body>
+</html>
